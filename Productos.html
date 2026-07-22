@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CODEL - Todo para tu hogar en un solo lugar.">
+  <title>CODEL | Todo para tu hogar</title>
+
+  <!-- Tipografía aproximada. Puede sustituirse por la utilizada en el sitio original. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+    <div class="header__container">
+
+        <!-- Logo -->
+        <a href="index.html" class="header__logo" aria-label="Ir al inicio">
+            <img
+                src="assets/logo.png"
+                alt="CODEL"
+                class="header__logo-img"
+            >
+        </a>
+
+        <!-- Control del menú móvil -->
+        <input
+            type="checkbox"
+            id="menu-toggle"
+            class="header__menu-checkbox"
+        >
+
+        <label
+            for="menu-toggle"
+            class="header__menu-button"
+            aria-label="Abrir menú de navegación"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <!-- Navegación -->
+        <nav class="header__nav" aria-label="Navegación principal">
+            <ul class="header__menu">
+
+                <li>
+                    <a href="index.html" class="header__link active">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="productos.html" class="header__link">
+                        Productos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="promociones.html" class="header__link">
+                        Promociones
+                    </a>
+                </li>
+
+                <li>
+                    <a href="nosotros.html" class="header__link">
+                        Nosotros
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html" class="header__link">
+                        Contacto
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+        <!-- Botón -->
+        <a
+            href="contacto.html"
+            class="header__cta"
+        >
+            Cotiza Ahora
+        </a>
+
+    </div>
+</header>
+
+<section class="products-hero">
+    <div class="products-hero__content">
+        <h1 class="products-hero__title">
+            Productos
+        </h1>
+    </div>
+</section>
+
+<section class="products-selection">
+
+    <div class="products-selection__container">
+
+        <!-- Imagen -->
+        <div class="products-selection__image">
+
+            <img
+                src="assets/todo-hogar.jpg"
+                alt="Todo para tu hogar"
+            >
+
+        </div>
+
+        <!-- Contenido -->
+        <div class="products-selection__content">
+
+            <span class="products-selection__subtitle">
+                NUESTRA SELECCIÓN
+            </span>
+
+            <h2>
+                Todo para tu hogar
+                <span>en un solo lugar</span>
+            </h2>
+
+            <p>
+                Encuentra electrodomésticos, tecnología, muebles y soluciones
+                para el descanso, seleccionados para brindarte comodidad,
+                funcionalidad y calidad en cada espacio de tu hogar.
+            </p>
+
+            <div class="products-progress">
+
+                <div class="progress-item">
+
+                    <div class="progress-header">
+                        <span>Electrodomésticos para el hogar</span>
+                        <strong>98%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <span style="width:98%"></span>
+                    </div>
+
+                </div>
+
+                <div class="progress-item">
+
+                    <div class="progress-header">
+                        <span>Tecnología y entretenimiento</span>
+                        <strong>96%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <span style="width:96%"></span>
+                    </div>
+
+                </div>
+
+                <div class="progress-item">
+
+                    <div class="progress-header">
+                        <span>Muebles y descanso</span>
+                        <strong>90%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <span style="width:90%"></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BENEFICIOS -->
+
+    <div class="products-selection__features">
+
+        <article>
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <div>
+
+                <h4>Productos de calidad</h4>
+
+                <p>
+                    Opciones confiables de marcas reconocidas para equipar tu
+                    hogar.
+                </p>
+
+            </div>
+
+        </article>
+
+        <article>
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <div>
+
+                <h4>Amplia variedad</h4>
+
+                <p>
+                    Encuentra diferentes modelos, estilos y alternativas para
+                    cada necesidad.
+                </p>
+
+            </div>
+
+        </article>
+
+        <article>
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <div>
+
+                <h4>Crédito disponible</h4>
+
+                <p>
+                    Facilidades de pago pensadas para ayudarte a comprar lo que
+                    necesitas.
+                </p>
+
+            </div>
+
+        </article>
+
+        <article>
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <div>
+
+                <h4>Atención personalizada</h4>
+
+                <p>
+                    Nuestro equipo te orienta para elegir el producto ideal para
+                    tu hogar.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+<section class="products-intro">
+    <div class="products-intro__container">
+
+        <div class="products-intro__heading">
+            <p class="products-intro__eyebrow">
+                Nuestros productos
+            </p>
+
+            <h2 class="products-intro__title">
+                Encuentra lo que tu
+                <span>hogar necesita</span>
+            </h2>
+        </div>
+
+        <div class="products-intro__content">
+            <p>
+                Explora nuestra selección de electrodomésticos, tecnología y
+                equipos para el hogar. En CODEL encontrarás productos
+                funcionales, modernos y de marcas reconocidas, con opciones de
+                crédito disponibles para facilitar tu compra.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="products-catalog">
+    <div class="products-catalog__container">
+
+        <div class="products-catalog__grid">
+
+            <!-- Cocina -->
+            <article class="product-card">
+                <div class="product-card__image-wrapper">
+                    <img
+                        src="assets/cocinas.png"
+                        alt="Catálogo de cocinas CODEL"
+                        class="product-card__image"
+                        loading="lazy"
+                    >
+
+                    <div class="product-card__brands">
+                        <span>Mabe</span>
+                        <span>LG</span>
+                    </div>
+                </div>
+
+                <div class="product-card__body">
+                    <h3 class="product-card__title">
+                        Cocinas
+                    </h3>
+
+                    <a
+                        href="pdf/catalogo-cocinas.pdf"
+                        class="product-card__button"
+                        download
+                    >
+                        Descargar PDF
+                    </a>
+                </div>
+            </article>
+
+            <!-- Parlantes -->
+            <article class="product-card">
+                <div class="product-card__image-wrapper">
+                    <img
+                        src="assets/parlantes.png"
+                        alt="Catálogo de parlantes CODEL"
+                        class="product-card__image"
+                        loading="lazy"
+                    >
+
+                    <div class="product-card__brands">
+                        <span>LG</span>
+                    </div>
+                </div>
+
+                <div class="product-card__body">
+                    <h3 class="product-card__title">
+                        Parlantes
+                    </h3>
+
+                    <a
+                        href="pdf/catalogo-parlantes.pdf"
+                        class="product-card__button"
+                        download
+                    >
+                        Descargar PDF
+                    </a>
+                </div>
+            </article>
+
+            <!-- Lavadoras -->
+            <article class="product-card">
+                <div class="product-card__image-wrapper">
+                    <img
+                        src="assets/lavadoras.png"
+                        alt="Catálogo de lavadoras CODEL"
+                        class="product-card__image"
+                        loading="lazy"
+                    >
+
+                    <div class="product-card__brands">
+                        <span>Mabe</span>
+                        <span>LG</span>
+                    </div>
+                </div>
+
+                <div class="product-card__body">
+                    <h3 class="product-card__title">
+                        Lavadoras
+                    </h3>
+
+                    <a
+                        href="pdf/catalogo-lavadoras.pdf"
+                        class="product-card__button"
+                        download
+                    >
+                        Descargar PDF
+                    </a>
+                </div>
+            </article>
+
+            <!-- Televisores -->
+            <article class="product-card">
+                <div class="product-card__image-wrapper">
+                    <img
+                        src="assets/televisores.png"
+                        alt="Catálogo de televisores CODEL"
+                        class="product-card__image"
+                        loading="lazy"
+                    >
+
+                    <div class="product-card__brands">
+                        <span>Mabe</span>
+                        <span>LG</span>
+                    </div>
+                </div>
+
+                <div class="product-card__body">
+                    <h3 class="product-card__title">
+                        Televisores
+                    </h3>
+
+                    <a
+                        href="pdf/catalogo-televisores.pdf"
+                        class="product-card__button"
+                        download
+                    >
+                        Descargar PDF
+                    </a>
+                </div>
+            </article>
+
+            <!-- Refrigeradoras -->
+            <article class="product-card">
+                <div class="product-card__image-wrapper">
+                    <img
+                        src="assets/refrigeradoras.png"
+                        alt="Catálogo de refrigeradoras CODEL"
+                        class="product-card__image"
+                        loading="lazy"
+                    >
+
+                    <div class="product-card__brands">
+                        <span>Mabe</span>
+                        <span>LG</span>
+                    </div>
+                </div>
+
+                <div class="product-card__body">
+                    <h3 class="product-card__title">
+                        Refrigeradoras
+                    </h3>
+
+                    <a
+                        href="pdf/catalogo-refrigeradoras.pdf"
+                        class="product-card__button"
+                        download
+                    >
+                        Descargar PDF
+                    </a>
+                </div>
+            </article>
+
+            <!-- Camas -->
+            <article class="product-card">
+                <div class="product-card__image-wrapper">
+                    <img
+                        src="assets/camas.png"
+                        alt="Catálogo de camas CODEL"
+                        class="product-card__image"
+                        loading="lazy"
+                    >
+
+                    <div class="product-card__brands">
+                        <span>Capri</span>
+                    </div>
+                </div>
+
+                <div class="product-card__body">
+                    <h3 class="product-card__title">
+                        Camas
+                    </h3>
+
+                    <a
+                        href="pdf/catalogo-camas.pdf"
+                        class="product-card__button"
+                        download
+                    >
+                        Descargar PDF
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- ======================================================
+       FOOTER
+       ====================================================== -->
+<footer class="site-footer" id="contacto">
+    <div class="site-footer__container">
+
+        <div class="site-footer__grid">
+
+            <!-- Información de CODEL -->
+            <div class="site-footer__brand">
+
+                <a href="index.html" class="site-footer__logo">
+                    <img
+                        src="assets/logo.png"
+                        alt="CODEL"
+                    >
+                </a>
+
+                <p class="site-footer__description">
+                    ¡Somos una empresa con las mejores promociones y los
+                    mejores precios del mercado!
+                </p>
+
+                <ul class="site-footer__contact">
+                    <li>
+                        <a href="tel:+50575504754">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+505 7550 4754</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="mailto:ventas1@codel-nicaragua.com">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>ventas1@codel-nicaragua.com</span>
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <!-- Menú -->
+            <nav class="site-footer__navigation" aria-label="Menú del pie de página">
+
+                <h2 class="site-footer__title">
+                    Menú
+                </h2>
+
+                <ul class="site-footer__menu">
+                    <li>
+                        <a href="index.html" class="active">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="productos.html">
+                            Productos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="promociones.html">
+                            Promociones
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="nosotros.html">
+                            Nosotros
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">
+                            Contacto
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            <!-- Publicaciones -->
+            <div class="site-footer__posts">
+
+                <h2 class="site-footer__title">
+                    Revisa nuestros posts
+                </h2>
+
+                <div class="facebook-post">
+    <iframe
+        src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fcodelnicaragua%2Fposts%2Fpfbid026RnQGSPrUSnQiPq8ZFZJgynPqEXZfud5jqaBErrAVHbuH48eovzQdNg3NyPf29AKl&show_text=true&width=500"
+        loading="lazy"
+        scrolling="no"
+        allowfullscreen
+        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+    </iframe>
+</div>
+
+            </div>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="site-footer__bottom">
+            <p>
+                Copyright © 2026 CODEL
+                <span>|</span>
+                Desarrollado por Anna Isabel Vargas.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>

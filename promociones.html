@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CODEL - Todo para tu hogar en un solo lugar.">
+  <title>CODEL | Todo para tu hogar</title>
+
+  <!-- Tipografía aproximada. Puede sustituirse por la utilizada en el sitio original. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+    <div class="header__container">
+
+        <!-- Logo -->
+        <a href="index.html" class="header__logo" aria-label="Ir al inicio">
+            <img
+                src="assets/logo.png"
+                alt="CODEL"
+                class="header__logo-img"
+            >
+        </a>
+
+        <!-- Control del menú móvil -->
+        <input
+            type="checkbox"
+            id="menu-toggle"
+            class="header__menu-checkbox"
+        >
+
+        <label
+            for="menu-toggle"
+            class="header__menu-button"
+            aria-label="Abrir menú de navegación"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <!-- Navegación -->
+        <nav class="header__nav" aria-label="Navegación principal">
+            <ul class="header__menu">
+
+                <li>
+                    <a href="index.html" class="header__link active">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="productos.html" class="header__link">
+                        Productos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="promociones.html" class="header__link">
+                        Promociones
+                    </a>
+                </li>
+
+                <li>
+                    <a href="nosotros.html" class="header__link">
+                        Nosotros
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html" class="header__link">
+                        Contacto
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+        <!-- Botón -->
+        <a
+            href="contacto.html"
+            class="header__cta"
+        >
+            Cotiza Ahora
+        </a>
+
+    </div>
+</header>
+
+<section class="promotions-hero">
+    <div class="promotions-hero__content">
+        <h1 class="promotions-hero__title">
+            Promociones
+        </h1>
+    </div>
+</section>
+
+<section class="promotions-intro">
+    <div class="promotions-intro__container">
+
+        <p class="promotions-intro__eyebrow">
+            Ofertas para tu hogar
+        </p>
+
+        <h2 class="promotions-intro__title">
+            Aprovecha nuestras
+            <span>promociones especiales</span>
+        </h2>
+
+        <p class="promotions-intro__description">
+            Encuentra productos seleccionados con precios y beneficios
+            especiales por tiempo limitado. Descubre nuevas oportunidades para
+            equipar tu hogar con electrodomésticos, tecnología y muebles de
+            marcas reconocidas.
+        </p>
+
+    </div>
+</section>
+
+<section class="promotions-gallery">
+    <div class="promotions-gallery__container">
+
+        <div class="promotions-gallery__grid">
+
+            <article class="promotion-card">
+                <img
+                    src="assets/promoción-cocina.jpg"
+                    alt="Promoción CODEL de cocina"
+                    class="promotion-card__image"
+                    loading="lazy"
+                >
+            </article>
+
+            <article class="promotion-card">
+                <img
+                    src="assets/promocion-hogar.jpg"
+                    alt="Promoción CODEL para equipar el hogar"
+                    class="promotion-card__image"
+                    loading="lazy"
+                >
+            </article>
+
+            <article class="promotion-card">
+                <img
+                    src="assets/promocion-audio.jpg"
+                    alt="Promoción CODEL de equipo de audio"
+                    class="promotion-card__image"
+                    loading="lazy"
+                >
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- ======================================================
+       FOOTER
+       ====================================================== -->
+<footer class="site-footer" id="contacto">
+    <div class="site-footer__container">
+
+        <div class="site-footer__grid">
+
+            <!-- Información de CODEL -->
+            <div class="site-footer__brand">
+
+                <a href="index.html" class="site-footer__logo">
+                    <img
+                        src="assets/logo.png"
+                        alt="CODEL"
+                    >
+                </a>
+
+                <p class="site-footer__description">
+                    ¡Somos una empresa con las mejores promociones y los
+                    mejores precios del mercado!
+                </p>
+
+                <ul class="site-footer__contact">
+                    <li>
+                        <a href="tel:+50575504754">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+505 7550 4754</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="mailto:ventas1@codel-nicaragua.com">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>ventas1@codel-nicaragua.com</span>
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <!-- Menú -->
+            <nav class="site-footer__navigation" aria-label="Menú del pie de página">
+
+                <h2 class="site-footer__title">
+                    Menú
+                </h2>
+
+                <ul class="site-footer__menu">
+                    <li>
+                        <a href="index.html" class="active">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="productos.html">
+                            Productos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="promociones.html">
+                            Promociones
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="nosotros.html">
+                            Nosotros
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">
+                            Contacto
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            <!-- Publicaciones -->
+            <div class="site-footer__posts">
+
+                <h2 class="site-footer__title">
+                    Revisa nuestros posts
+                </h2>
+
+                <div class="facebook-post">
+    <iframe
+        src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fcodelnicaragua%2Fposts%2Fpfbid026RnQGSPrUSnQiPq8ZFZJgynPqEXZfud5jqaBErrAVHbuH48eovzQdNg3NyPf29AKl&show_text=true&width=500"
+        loading="lazy"
+        scrolling="no"
+        allowfullscreen
+        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+    </iframe>
+</div>
+
+            </div>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="site-footer__bottom">
+            <p>
+                Copyright © 2026 CODEL
+                <span>|</span>
+                Desarrollado por Anna Isabel Vargas.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
